@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Instructions App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <p class="eyebrow">Project 1</p>
+        <h1>Weather App</h1>
+        <p class="hero-text">
+          Search any city and fetch live weather data from OpenWeatherMap with a polished, responsive layout.
+        </p>
+        <ul class="instruction-list">
+          <li>Fetch live weather data using the OpenWeatherMap API.</li>
+          <li>Show city, temperature, humidity, condition, and weather icons.</li>
+          <li>Use async/await for API calls and error handling.</li>
+          <li>Search dynamically by city name from the input box.</li>
+        </ul>
+      </div>
+
+      <div class="hero-panel">
+        <form id="searchForm" class="search-card">
+          <label for="cityInput">Search city</label>
+          <div class="search-row">
+            <input id="cityInput" type="text" placeholder="Try Kolkata, London, Tokyo..." autocomplete="off">
+            <button type="submit">Get Weather</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="weather-grid">
+      <article class="weather-card weather-card--main">
+        <div id="status" class="status-badge">Ready to search</div>
+
+        <div id="weatherContent" class="weather-content weather-content--empty">
+          <div class="placeholder-art" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <h2>Weather preview</h2>
+          <p>
+            Search for a city and the live forecast details will appear here.
+          </p>
+        </div>
+      </article>
+
+      <aside class="tips-card">
+        <h3>What this app includes</h3>
+        <ul>
+          <li>OpenWeatherMap integration</li>
+          <li>Async/await fetch workflow</li>
+          <li>Responsive mobile-friendly design</li>
+          <li>Humidity, feels-like, and wind details</li>
+          <li>Weather icon support from API response</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
